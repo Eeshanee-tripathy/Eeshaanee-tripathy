@@ -29,4 +29,4 @@
 ---
 
 ### 🌐 Connect  
-[LinkedIn](https://www.linkedin.com/in/eeshanee-tripathy) • [Email](mailto:eeshaneetripathy8@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/eeshanee-tripathy1) • [Email](mailto:eeshaneetripathy.official@gmail.com)
